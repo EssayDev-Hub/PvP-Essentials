@@ -1,0 +1,29 @@
+{
+	"schemaVersion": 1,
+	"id": "pvp-essentials",
+	"version": "${version}",
+	"name": "PVP Essentials",
+	"description": "A cool client-side utility suite: jump reset & mace swap accuracy, shield stun tracking, opponent armor/item info box, fullbright, reach/coords/FPS/CPS/angle/hit accuracy/3-block HUD boxes, /oppinfo, all configurable via the O key GUI.",
+	"authors": [
+		"PVP Essentials"
+	],
+	"license": "CC0-1.0",
+	"environment": "client",
+	"mixins": [
+		"pvp-essentials.mixins.json"
+	],
+	"entrypoints": {
+		"client": [
+			"com.pvpressentials.pve.PvpEssentialsClient"
+		],
+		"modmenu": [
+			"com.pvpressentials.pve.compat.ModMenuCompat"
+		]
+	},
+	"depends": {
+		"fabricloader": ">=0.16.14",
+		"minecraft": "~1.21.11",
+		"java": ">=21",
+		"fabric-api": "*"
+	}
+}

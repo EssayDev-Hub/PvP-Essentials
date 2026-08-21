@@ -1,0 +1,21 @@
+{
+	"required": true,
+	"package": "com.pvpressentials.pve.mixin",
+	"compatibilityLevel": "JAVA_21",
+	"refmap": "pvp-essentials.refmap.json",
+	"client": [
+		"ClientPlayNetworkHandlerMixin",
+		"MouseMixin",
+		"MinecraftClientMixin",
+		"EntityRendererMixin",
+		"SimpleOptionAccessor",
+		"PingMeasurerAccessor",
+		"PostEffectPassMixin",
+		"WorldMixin",
+		"WorldRendererMixin",
+		"ParticleManagerMixin"
+	],
+	"injectors": {
+		"defaultRequire": 1
+	}
+}

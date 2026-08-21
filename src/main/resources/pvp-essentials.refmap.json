@@ -1,0 +1,22 @@
+{
+	"mappings": {
+		"com/pvpressentials/pve/mixin/InGameHudMixin": {
+			"renderCrosshair": "method_1736"
+		},
+		"com/pvpressentials/pve/mixin/ClientPlayNetworkHandlerMixin": {
+			"onEntityDamage": "method_49034",
+			"onEntityAnimation": "method_11160"
+		}
+	},
+	"data": {
+		"named:intermediary": {
+			"com/pvpressentials/pve/mixin/InGameHudMixin": {
+				"renderCrosshair": "method_1736"
+			},
+			"com/pvpressentials/pve/mixin/ClientPlayNetworkHandlerMixin": {
+				"onEntityDamage": "method_49034",
+				"onEntityAnimation": "method_11160"
+			}
+		}
+	}
+}
